@@ -1,1 +1,1 @@
-1 ([Connector for Microsoft Dynamics Blog](Http://blogs.msdn.com/b/dynamicsconnector))
+[Connector for Microsoft Dynamics Blog](Http://blogs.msdn.com/b/dynamicsconnector)
