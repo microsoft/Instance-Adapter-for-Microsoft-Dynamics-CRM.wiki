@@ -1,5 +1,8 @@
-# Welcome to the Instance-Adapter-for-Microsoft-Dynamics-CRM wiki!
+# Welcome to the Instance Adapter for Microsoft Dynamics CRM wiki!
 
-## [[Getting Started]]
+***
+Here you will find all of the relevant info on the Instance adapter as well as links to other sites with relevant information.
 
-## [[Deploying the Instance Adapter]]
+### [[Getting Started]]
+
+### [[Deploying the Instance Adapter]]
