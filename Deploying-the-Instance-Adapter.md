@@ -19,11 +19,13 @@
 * When integrating data between two systems, it’s important to run your maps in a specific order to avoid errors due to dependencies within the maps.  Currently, the Connector does not offer a mechanism for automatic ordering, so the task of understanding the proper order to run the maps in falls on the implementer.
 
 * Picklists
-What the Picklist integration does
-* Adds any options to existing optionsets on the destination organization that are present in the source organization and not in the destination
-* Creates new global optionsets if they do not already exist on the destination organization.
-What the Picklist integration does not do
-* Create new local optionsets on entities
+
+**What the Picklist integration does**
+Adds any options to existing optionsets on the destination organization that are present in the source organization and not in the destination
+Creates new global optionsets if they do not already exist on the destination organization.
+
+**What the Picklist integration does not do**
+Create new local optionsets on entities
 
 * Business Units
 Business units in the source and destination organizations must have the same values for their “name” attribute in order for them to be matched properly and these units need to be created prior to running the integration.
