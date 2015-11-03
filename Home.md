@@ -1,6 +1,5 @@
 # Welcome to the Instance Adapter for Microsoft Dynamics CRM wiki
 
-***
 Here you will find relevant information on the Instance adapter as well as links to other sites with relevant information.
 
 ### [[Getting Started]]
