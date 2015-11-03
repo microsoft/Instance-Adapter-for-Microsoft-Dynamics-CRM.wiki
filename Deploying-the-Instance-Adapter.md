@@ -20,13 +20,13 @@ When integrating data between two systems, it’s important to run your maps in 
 
 **Picklists**
 
-What the Picklist integration does
+* What the Picklist integration does
 
 Adds any options to existing optionsets on the destination organization that are present in the source organization and not in the destination
 
 Creates new global optionsets if they do not already exist on the destination organization.
 
-What the Picklist integration does not do
+* What the Picklist integration does not do
 
 Create new local optionsets on entities
 
