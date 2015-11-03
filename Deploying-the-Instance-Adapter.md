@@ -18,35 +18,37 @@
 ## Notes
 When integrating data between two systems, it’s important to run your maps in a specific order to avoid errors due to dependencies within the maps.  Currently, the Connector does not offer a mechanism for automatic ordering, so the task of understanding the proper order to run the maps in falls on the implementer.
 
-Picklists
+**Picklists**
 
-**What the Picklist integration does**
+What the Picklist integration does
 
 Adds any options to existing optionsets on the destination organization that are present in the source organization and not in the destination
 
 Creates new global optionsets if they do not already exist on the destination organization.
 
-**What the Picklist integration does not do**
+What the Picklist integration does not do
 
 Create new local optionsets on entities
 
-Business Units
+**Business Units**
 
-Business units in the source and destination organizations must have the same values for their “name” attribute in order for them to be matched properly and these units need to be created prior to running the integration.
+Business units in the source and destination organizations must have the same values for their “name” attribute in order for them to be matched properly and these units need to be created prior to running the integration
 
-Users
+**Users**
 
-System Users will also need to have the same values for their “fullname” attribute in order to be matched and referenced properly and these users should be created prior to running the integration.
+System Users will also need to have the same values for their “fullname” attribute in order to be matched and referenced properly and these users should be created prior to running the integration
 
-Teams
+**Teams**
 
-Require that business units and system users be setup prior to integration.
-Security Roles
+Require that business units and system users be setup prior to integration
+
+**Security Roles**
  
-Require that business units and system users be setup prior to integration.
-Field Security Roles
+Require that business units and system users be setup prior to integration
 
-Require that teams and system users be setup prior to integration.
+**Field Security Roles**
+
+Require that teams and system users be setup prior to integration
 
 ## Additional Resources
 * Connector for Microsoft Dynamics blog: http://blogs.msdn.com/b/dynamicsconnector
